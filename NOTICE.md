@@ -1,11 +1,9 @@
 # Profile artwork and credits
 
-The Casablanca illustration and three project icons were created with OpenAI ImageGen for Nizar Gassab. The profile heading uses [Manrope](https://github.com/sharanda/manrope), distributed under the SIL Open Font License.
+This profile adapts the page structure and banner composition of [walidbosso/walidbosso](https://github.com/walidbosso/walidbosso), licensed under Apache-2.0. See [LICENSE-walidbosso.txt](LICENSE-walidbosso.txt). The avatar, title, contact links, introduction, projects and statistics are personalized for Nizar Gassab.
 
-The desktop and mobile calendars are drawn by [scripts/update_profile.py](scripts/update_profile.py) from the contribution calendar GitHub exposes to the repository workflow. Both layouts use the same daily counts.
+The Full Stack & AI Developer banner was edited with OpenAI ImageGen using [the earlier banner](assets/header-developer.png). The coding GIFs come from public GitHub attachments referenced by the original design. Shields.io supplied the service and technology badges.
 
-## Earlier profile
+[The profile script](scripts/update_profile.py) renders the two calendars, activity panels and animation from the GitHub data available to this repository’s workflow. Language counts use the primary language GitHub reports for each public, non-fork repository. Project descriptions distinguish freelance work from contributions made on engineering teams.
 
-The previous presentation adapted the structure and banner composition of [walidbosso/walidbosso](https://github.com/walidbosso/walidbosso), licensed under Apache-2.0. The license is preserved in [LICENSE-walidbosso.txt](LICENSE-walidbosso.txt). The header likeness and text, introduction, contact links, skills, project cards, statistics and visualizations were modified for Nizar Gassab. The original coding GIFs came from the public GitHub attachment links in that reference. Shields.io provided the earlier service and technology badges.
-
-The earlier banner, badges, project panels, animations and statistics remain in this repository as historical assets.
+The alternate Casablanca illustration and three project icons in assets/profile were made with OpenAI ImageGen. The Casablanca heading uses [Manrope](https://github.com/sharanda/manrope), distributed under the SIL Open Font License.
