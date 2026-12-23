@@ -178,7 +178,7 @@ def render_stats(calendar, days, repos):
     langs = Counter(r["primaryLanguage"]["name"] for r in nodes if r.get("primaryLanguage"))
     body = [text(24, 36, "Public repositories", 23, BLUE, 700),
             text(411, 36, repos["totalCount"], 23, GREEN, 700, "end")]
-    for i, (lang, count) in enumerate(langs.most_common(4)):
+    for i, (lang, count) in enumerate(sorted(langs.items(), key=lambda pair: (-pair[1], pair[0]))[:4]):
         y = 73 + i * 32
         length = round(179 * count / max(langs.values()))
         body += [text(24, y, lang[:16], 16, INK),
@@ -187,7 +187,7 @@ def render_stats(calendar, days, repos):
                  text(411, y, count, 17, INK, 600, "end")]
     if not langs:
         body.append(text(24, 101, "No primary language detected yet.", 16))
-    note = "Top languages by repository · excludes forks"
+    note = "Primary languages · public non-fork repositories"
     if len(nodes) < repos["totalCount"]:
         note = f"Top languages · {len(nodes)} recently updated repositories"
     body.append(text(24, 206, note, 14))

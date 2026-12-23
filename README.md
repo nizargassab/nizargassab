@@ -1,5 +1,6 @@
 <!-- Original layout adapted from walidbosso/walidbosso. See NOTICE.md. -->
-<a id="top"></a>
+
+<div id="top" align="center">
 <a href="https://nizar-gassab-portfolio.vercel.app/">
   <img src="assets/header-full-stack-ai.webp" width="100%" alt="Hi! I’m Nizar Gassab. Full Stack &amp; AI Developer. View my portfolio.">
 </a>
@@ -7,6 +8,7 @@
   <source media="(max-width: 650px)" srcset="https://raw.githubusercontent.com/nizargassab/nizargassab/main/assets/generated/calendar-mobile.svg">
   <img width="100%" src="assets/generated/calendar.svg" alt="My GitHub contributions over the past year. Each square is one day. Brighter green means more contributions.">
 </picture>
+</div>
 
 <p align="center">
 <a href="https://nizar-gassab-portfolio.vercel.app/"><img src="assets/badges/my-portfolio.svg" alt="My Portfolio" /></a>
@@ -15,9 +17,9 @@
   <a href="https://wa.me/212625292266"><img src="assets/badges/whatsapp.svg" alt="WhatsApp" /></a>
 </p>
 
-## Hello there, fellow &lt;coder /&gt;! <img src="https://user-images.githubusercontent.com/74038190/214644152-52f47eb3-5e31-4f47-8758-05c9468d5596.gif" width="30" alt="Hello" />
+## Hello, fellow &lt;coder /&gt;! <img src="https://user-images.githubusercontent.com/74038190/214644152-52f47eb3-5e31-4f47-8758-05c9468d5596.gif" width="30" alt="Hello" />
 
-<img align="right" src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif" width="135" alt="Developer coding at a laptop" />
+<img align="right" src="https://user-images.githubusercontent.com/74038190/229223156-0cbdaba9-3128-4d8e-8719-b6b4cf741b67.gif" width="120" alt="Developer coding at a laptop" />
 
 I’m **Nizar Gassab**, a **Full Stack & AI Developer** based in Casablanca, Morocco.
 
